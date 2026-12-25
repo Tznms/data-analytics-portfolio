@@ -71,4 +71,4 @@ Some datasets may be excluded from GitHub because of file-size limitations or ot
 
 I am a final-year Computer Science student specialising in Data Science at Multimedia University (MMU), Malaysia.
 
-I am interested in using data analytics and technology to understand real-world problems and support better decision-making. Through this portfolio, I aim to strengthen my practical skills, document my learning progress, and showcase the projects I develop.
+I am interested in using data analytics and technology to understand real world problems and support better decision making. Through this portfolio, I aim to strengthen my practical skills, document my learning progress, and showcase the projects I develop.
